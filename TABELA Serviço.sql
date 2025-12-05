@@ -1,0 +1,4 @@
+CREATE TABLE Servico (
+    CodServico INT PRIMARY KEY AUTO_INCREMENT,
+    TipoServico VARCHAR(40)
+);
